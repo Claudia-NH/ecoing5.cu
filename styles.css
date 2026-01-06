@@ -1,0 +1,469 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('fondofuturista10.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+}
+
+/* Secciones */
+.section {
+  display: none;
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+}
+.section.active { display: block; }
+
+/* Logo + nombre */
+.brand-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.logo-name {
+  display: flex;
+  margin-bottom: 10px;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: nowrap;
+
+  /* Animación de entrada */
+  opacity: 0;
+  transform: translateX(-140px) rotateY(-25deg);
+  animation: brandIn 1.6s cubic-bezier(0.25,1,0.5,1) forwards;
+}
+
+.logo {
+  width: clamp(64px, 10vw, 96px);
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.company-name {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(1.2rem, 3.8vw, 2rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #fff;
+  text-align: center;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  max-width: 80vw;
+}
+
+@keyframes brandIn {
+  0%   { opacity: 0; transform: translateX(-140px) rotateY(-25deg); }
+  75%  { opacity: 1; transform: translateX(0) rotateY(0deg); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* Texto de bienvenida */
+.welcome {
+  margin-top: 0;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.welcome-text {
+  display: inline-block;
+  white-space: normal;
+  text-align: center;
+  font-size: clamp(1rem, 3vw, 1.6rem);
+  font-weight: bold;
+  color: #fff;
+}
+
+.cascade-word {
+  display: inline-block;
+  margin: 0 6px;
+  opacity: 0;
+  transform: translateY(-40px);
+  animation: cascadeIn 0.8s ease forwards;
+}
+
+@keyframes cascadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Foto animada */
+.photo-block {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.animated-photo {
+  position: relative;
+  display: inline-block;
+}
+
+.animated-photo img {
+  width: clamp(220px, 42vw, 360px);
+  border-radius: 10px;
+}
+
+/* Animación entrada foto */
+.left-in {
+  opacity: 0;
+  transform: translateX(-150px) rotateY(-20deg);
+  animation: photoSpinIn 2s ease-out forwards;
+  animation-delay: var(--photo-delay, 0s);
+}
+
+@keyframes photoSpinIn {
+  0%   { opacity: 0; transform: translateX(-150px) rotateY(-180deg); }
+  50%  { opacity: 1; transform: translateX(-75px) rotateY(-90deg); }
+  75%  { opacity: 1; transform: translateX(-30px) rotateY(-45deg); }
+  100% { opacity: 1; transform: translateX(0) rotateY(0deg); }
+}
+
+/* Flechas navegación */
+.arrow-left, .arrow-right {
+  position: absolute;
+  bottom: 10px;
+  width: 0;
+  height: 0;
+  cursor: pointer;
+}
+
+.arrow-left {
+  left: 10px;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid transparent;
+  border-right: 10px solid #5e86b4;
+}
+
+.arrow-right {
+  right: 10px;
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid transparent;
+  border-left: 24px solid #5e86b4;
+}
+
+.arrow-right:hover,
+.arrow-left:hover {
+  transform: scale(1.2);
+}
+
+/* Barra superior navegación */
+.side-nav {
+  position: fixed;        
+  top: 0;
+  left: 0;
+  width: 100%;            
+  display: flex;
+  justify-content: center;
+  align-items: center;    
+  background: transparent;    
+  padding: 10px 0;
+  z-index: 1000;          
+}
+
+.side-nav button {
+  margin: 0 8px;        
+  padding: 10px 20px;
+  background: #0078d7;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.side-nav button:hover {
+  background: rgba(0, 0, 50, 0.8);
+}
+
+/* Área de contenido */
+.content-area {
+  text-align: center;
+  margin-left: 140px;
+}
+
+.content-block {
+  display: none;
+}
+
+.content-block.active {
+  display: block;
+}
+
+/* Lista de servicios */
+.services-list {
+  margin: -20px auto 0 auto;
+  padding: 0;
+  max-width: 600px;
+  text-align: left;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: white;
+}
+
+/* Foto portada animada */
+.photo-right {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px; 
+}
+
+.photo-right img.animate-once {
+  opacity: 0;
+  transform: translateX(150px) rotateY(90deg);
+  animation: photoIn 1.8s ease-out forwards;
+  width: clamp(200px, 35vw, 480px);
+  height: auto;
+  border-radius: 8px;
+}
+
+.photo-right img {
+  opacity: 1;
+  transform: none;
+  width: clamp(200px, 35vw, 480px);
+  height: auto;
+  border-radius: 8px;
+}
+
+@keyframes photoIn {
+  0%   { opacity: 0; transform: translateX(150px) rotateY(90deg); }
+  100% { opacity: 1; transform: translateX(0) rotateY(0deg); }
+}
+
+.content-block p,
+.content-block li,
+.content-block h2 {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+/* Botones de navegación sección 3 */
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.nav-buttons button {
+  padding: 10px 20px;
+  background: rgba(0, 0, 50, 0.8);  
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-buttons button:hover {
+  background: rgba(0, 0, 80, 0.9);
+  transform: scale(1.05);
+}
+
+/* Contenido multimedia */
+.media-content {
+  display: none;
+  margin-top: 20px;
+}
+
+.media-content.active {
+  display: block;
+}
+
+#photos-content,
+#videos-content {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: black;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+}
+
+#photos-content.active,
+#videos-content.active {
+  display: flex;
+}
+
+#photos-content img,
+#videos-content video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 2000;
+}
+
+/* Estilos generales del pie de página */
+section .footer-section {
+  margin-top: 100px;   
+}
+
+.footer-section {
+  color: #f1f1f1;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: flex-start;
+  font-family: Arial, sans-serif;
+}
+
+/* Bloques internos con fondo separado */
+.contact-info p,
+.contact-form p {
+  display: flex;
+  align-items: center;
+  background-color: #444;   
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 5px;
+}
+
+.contact-info i,
+.contact-form i {
+  min-width: 25px;      
+  text-align: center;
+  margin-right: 10px;
+  color: #27298b;
+}
+
+/* Inputs y textarea dentro de p */
+.contact-form input,
+.contact-form textarea {
+  flex: 1;               
+  background-color: transparent;
+  color: #f1f1f1;
+  border: none;
+  outline: none;
+  padding: 8px;
+}
+
+/* Botones dentro de p */
+.contact-form button {
+  background-color: #27298b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.contact-form button:hover {
+  background-color: #27298b;
+  transform: scale(1.05);
+}
+
+/* Labels con íconos */
+.contact-form label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.contact-form label i {
+  color: #27298b;
+  margin-right: 5px;
+  transition: color 0.3s ease;
+}
+
+.contact-form label:hover i {
+  color: #27298b;
+}
+
+/* Botones */
+.contact-form button {
+  background-color: #27298b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.contact-form button:hover {
+  background-color: #27298b;
+  transform: scale(1.05);
+}
+
+.contact-form button i {
+  margin-right: 5px;
+}
+
+/* Flechas de navegación */
+.arrow-left, .arrow-right {
+  position: absolute;  
+  bottom: 20px;         
+  z-index: 4000;        
+  width: 30px;
+  height: 30px;
+  border-top: 5px solid #f1f1f1;
+  border-right: 5px solid #f1f1f1;
+  cursor: pointer;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.arrow-left {
+  left: 20px;           
+  transform: rotate(-135deg);
+}
+
+.arrow-right {
+  right: 20px;          
+  transform: rotate(45deg);
+}
+
+.arrow-left:hover {
+  transform: scale(1.2) rotate(-135deg);
+  border-color: #27298b;
+}
+
+.arrow-right:hover {
+  transform: scale(1.2) rotate(45deg);
+  border-color: #27298b;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .footer-section {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.fullscreen {
+  display: none; 
+}
+
+.fullscreen.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;            
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: black;
+  z-index: 3000;
+}
+
+

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECOING5</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- PRIMERA SECCIÓN -->    
+<section id="section1" class="section active">
+  <header class="brand-header">
+    <div class="logo-name">
+      <img src="logo.png" alt="Logo ECOING5" class="logo" />
+      <h1 class="company-name">
+        EMPRESA CONSTRUCTORA DE OBRAS DE INGENIERÍA No.5
+      </h1>
+    </div>
+  </header>
+
+  <div class="welcome">
+    <p class="welcome-text">
+      Bienvenidos al sitio web de la Empresa Constructora de Obras de Ingeniería No.5. En la Ecoing5 diseñamos el futuro de la infraestructura vial con tecnología de avanzada, precisión y visión. Explora nuestros proyectos, conoce nuestros servicios y descubre cómo convertimos ideas en caminos. Seguridad en cada obra, clientes satisfechos y trayectoria sólida. La Ecoing5, en pavimentación, tu mejor opción.
+    </p>
+  </div>
+
+  <div class="photo-block">
+    <div class="animated-photo left-in">
+      <img src="02.jpg" alt="Foto Empresa 1" />
+    </div>
+      <!-- Flecha para pasar a la segunda sección -->
+      <div class="arrow-right" onclick="showSection('section2')"></div>
+    </div>
+</section>
+
+<!-- SEGUNDA SECCIÓN -->
+<section id="section2" class="section">
+  <nav class="side-nav">
+    <button onclick="showContent('inicio')">INICIO</button>
+    <button onclick="showContent('historia')">HISTORIA</button>
+    <button onclick="showContent('mision')">MISIÓN</button>
+    <button onclick="showContent('vision')">VISIÓN</button>
+    <button onclick="showContent('productos')">PRODUCTOS</button>
+    <button onclick="showContent('servicios')">SERVICIOS</button>
+    <button onclick="showContent('estructura')">ESTRUCTURA</button>
+  </nav>
+
+  <!-- Contenido dinámico -->
+  <div class="content-area">
+    <div id="inicio" class="content-block hidden">
+      <p>La ECOING 5 es una Empresa Nacional con personalidad jurídica independiente y patrimonio propio, con categoría I, que tiene como objeto social aprobado por la resolución 662/2013 emitido el 12 de nov. 2013 por el Ministro del MEP:
+“Elaborar hormigones asfálticos fríos y calientes y su colocación en obra”.
+</p>
+      <div class="arrow-left" onclick="showSection('section2')"></div>
+    </div>
+
+    <div id="historia" class="content-block hidden">
+      <p>La Empresa Constructora de Obras de Ingeniería No.5 (ECOING 5) fue creada en diciembre de 1976, atendiendo en esa época diferentes frentes de trabajo: 
+Movimiento de tierra, Construcción de caminos agrícolas, Vías férreas, Puentes y Viales. En enero del 2003 se autoriza por el CECM su incorporación al 
+Sistema de Dirección y Control Empresarial (Perfeccionamiento Empresarial) manteniéndose en el mismo hasta la fecha. En el año 2006 adquiere 3 Plantas 
+de HAC de nueva tecnología, así como Camiones de Volteo, Rastras con Vagones, Pavimentadoras, Cilindros, etc., con un alcance y estructura nacional con 
+Unidades en las Tunas y Villa Clara para la producción y pavimentación con HAC y un Tren de Reciclado en Holguín. En el año 2010 se decide por el MICONS
+pasar la Unidad de las Tunas a la Empresa de Viales de Granma y el Tren de Reciclado a la ECOING No 25 de Villa Clara quedando la actual ECOING No 5 para
+la atención de la Habana y con cierto alcance en el Fresado a nivel Nacional. Cuenta actualmente con 3 Unidades de Producción descritas como Unidad de 
+Producción Industrial con 3 Plantas de Hormigón Asfaltico Caliente (HAC), Unidad de Fresado y Pavimentación fusionada a la Unidad de Puentes y Túneles. 
+De igual modo cuenta con 2 Unidades deServicios; Unidad se Servicios Técnicos a la Maquinaria y la Unidad de Logística, así como la Oficina Central de 
+la Dirección de la Empresa.
+</p>
+      <div class="arrow-left" onclick="showSection('section2')"></div>
+    </div>
+
+    <div id="mision" class="content-block hidden">
+      <p>La Empresa Constructora de Obras de Ingeniería No.5 rehabilita los viales de la capital, aeródromos y autopistas del país, así como las ventas de HAC a
+terceros, a partir del uso de las nuevas tecnologías en las actividades de bacheo a presión, elaboración, fresado y colocación en obras de hormigón 
+asfáltico caliente con calidad reconocida.</p>
+      <div class="arrow-left" onclick="showSection('section2')"></div>
+    </div>
+
+    <div id="vision" class="content-block hidden">
+      <p>Somos la Empresa Constructora de Obras de Ingeniería No.5, líderes en las producciones de mezclas asfálticas y rehabilitación vial del país, con sistemas productivos amigables con el medioambiente, con un Sistema de Gestión Integrada certificado por las normas vigentes de calidad, medioambiente y seguridad y salud del trabajo, con un estilo de dirección proactivo y un personal competente y comprometido.  </p>
+      <div class="arrow-left" onclick="showSection('section2')"></div>
+    </div>
+
+    <div id="productos" class="content-block hidden">
+      <p>Elaboramos hormigones asfálticos calientes y fríos, líder nacional  en la producción de mezcla asfáltica.
+</p>
+      <div class="arrow-left" onclick="showSection('section2')"></div>
+    </div>
+
+    <!-- ✅ SERVICIOS -->
+    <div id="servicios" class="content-block hidden">
+      <div class="services-list">
+        <p>01. FRESADO DE PAVIMENTO.</p>
+        <p>02. ELABORACIÓN DE MEZCLA ASFÁLTICA.</p>
+        <p>03. PAVIMENTACIÓN DE AERÓDROMOS, AUTOPISTAS Y VÍAS.</p>
+        <p>04. SELLADO DE JUNTAS.</p>
+        <p>05. BACHEO EN FRÍO Y CALIENTE.</p>
+        <p>06. FABRICACIÓN DE EMULSIONES ASFÁLTICAS.</p>
+        <p>07. BACHEO A PRESIÓN.</p>
+        <p>08. COLOCACIÓN DE LECHADAS ASFÁLTICAS.</p>
+        <p>09. REJUVENECIMIENTO DE PAVIMENTOS.</p>
+        <p>10. REPARACIÓN DE PUENTES Y OBRAS DE FÁBRICAS.</p>
+      </div>
+      <div class="arrow-left" onclick="showSection('section2')"></div>
+    </div>
+
+    <div id="estructura" class="content-block hidden">
+      <img src="organigrama.png" alt="Estructura de la empresa"/>
+      <div class="arrow-left" onclick="showSection('section2')"></div>
+    </div>
+  </div>
+
+  <!-- Foto portada -->
+  <div class="photo-right">
+    <img src="portada.jpg" alt="Portada Empresa" />
+    <!-- Flecha para volver a la primera sección -->
+    <div class="arrow-left" onclick="showSection('section1')"></div>
+    <!-- Flecha para ir a la tercera sección -->
+    <div class="arrow-right" onclick="showSection('section3')"></div>
+  </div>
+</section>
+
+<!-- TERCERA SECCIÓN -->
+<section id="section3" class="section">
+  <h2 class="section-title">Multimedia</h2>
+
+  <!-- Botones de navegación -->
+  <div class="nav-buttons">
+    <button onclick="showMedia('photos')">Fotos</button>
+    <button onclick="showMedia('videos')">Videos</button>
+  </div>
+
+  <!-- Contenido Fotos -->
+  <div id="photos-content" class="fullscreen">
+  <img id="slideshowImage" src="" alt="Slideshow">
+  <div class="arrow-left" onclick="showSection('section3')"></div>
+</div>
+
+  <!-- Contenido Videos -->
+  <div id="videos-content" class="fullscreen">
+  <video id="videoPlayer" controls>
+    <source src="VideoEcoing5.mp4" type="video/mp4">
+    Tu navegador no soporta la etiqueta de video.
+  </video>
+
+  <!-- Flecha afuera del video -->
+  <div class="arrow-left" onclick="showSection('section3')"></div>
+</div>
+
+ <!-- Pie de página -->
+<section>
+  <div class="footer-section">
+    <!-- Datos de contacto -->
+    <div class="contact-info">
+      <h3>Datos de Contacto</h3>
+      <p><i class="fas fa-building"></i> Empresa Ecoing5</p>
+      <p><i class="fas fa-phone"></i> Tel: +53 76945115</p>
+      <p><i class="fas fa-envelope"></i> Email: carlosacosta@ecoing5.cu</p>
+      <p><i class="fas fa-map-marker-alt"></i> Dirección: Calzada de Managua No.3 e/ Mangos y Carretera el Cuervo, Calvario, Arroyo Naranjo, La Habana, Cuba</p>
+    </div>
+
+    <!-- Formulario -->
+<div class="contact-form">
+  <h3>Formulario de Contacto</h3>
+  <form action="#" method="post">
+    <p>
+      <i class="fas fa-user"></i> 
+      <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+    </p>
+
+    <p>
+      <i class="fas fa-at"></i> 
+      <input type="email" id="correo" name="correo" placeholder="Correo" required>
+    </p>
+
+    <p>
+      <i class="fas fa-comment-dots"></i> 
+      <textarea id="mensaje" name="mensaje" placeholder="Mensaje" required></textarea>
+    </p>
+
+    <p>
+      <button type="submit"><i class="fas fa-paper-plane"></i> Enviar mensaje</button>
+      <button type="reset"><i class="fas fa-times"></i> Cancelar</button>
+    </p>
+  </form>
+</div>
+
+    <!-- Flechas de navegación -->
+    <div class="arrow-left" onclick="showSection('section2')"></div>
+    <div class="arrow-right" onclick="showSection('section1')"></div>
+  </div>
+</section>
+</body>
+</html>
